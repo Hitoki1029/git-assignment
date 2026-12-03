@@ -9,6 +9,5 @@ int main(void) {
 
     printf("合計: %d\n", a + b);
 printf("計算が終わりました。\n");
-printf("Gitの追加課題です。\n");
     return 0;
 }
