@@ -1,0 +1,13 @@
+
+#include <stdio.h>
+
+int main(void) {
+    int a, b;
+
+    printf("整数を2つ入力してください: ");
+    scanf("%d %d", &a, &b);
+
+    printf("合計: %d\n", a + b);
+
+    return 0;
+}
