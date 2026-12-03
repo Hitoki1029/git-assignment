@@ -8,6 +8,6 @@ int main(void) {
     scanf("%d %d", &a, &b);
 
     printf("合計: %d\n", a + b);
-
+printf("計算が終わりました。\n");
     return 0;
 }
